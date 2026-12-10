@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "kotione": { "type": "http", "url": "https://kotione.com/mcp" }
+  }
+}

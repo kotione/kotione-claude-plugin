@@ -1,0 +1,11 @@
+{
+  "name": "kotione",
+  "owner": { "name": "KotiOne", "url": "https://kotione.com" },
+  "plugins": [
+    {
+      "name": "kotione",
+      "source": "./",
+      "description": "Review an AI agent before you build it: steps, tool permissions, human checkpoints, proven vs assumed, and the simplest build method."
+    }
+  ]
+}
