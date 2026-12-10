@@ -4,5 +4,6 @@
   "description": "Review an AI agent before you build it: map the steps, set tool permissions and human checkpoints, separate proven from assumed, and get the simplest build method — including when you don't need an agent.",
   "author": { "name": "KotiOne", "url": "https://kotione.com" },
   "homepage": "https://kotione.com",
+  "repository": "https://github.com/kotione/kotione-claude-plugin",
   "keywords": ["ai-agents", "agent-design", "governance", "human-in-the-loop", "planning"]
 }
