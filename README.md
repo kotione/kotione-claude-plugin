@@ -40,7 +40,7 @@ validated.
 | `start_agent_review` | Starts a review from your description; returns the next question and the map link | no |
 | `record_answer` | Records your next answer in the review | no |
 | `get_agent_review` | The review's current state: stage, risks, human checks, build method | yes |
-| `get_pilot_brief` | The hand-off brief (Markdown) | yes |
+| `get_pilot_brief` | The hand-off brief, the Agent Decision Record (Markdown); on the free plan a preview, the full record is in [KotiOne Pro](https://kotione.com/pricing) | yes |
 | `record_pilot_outcome` | Records how the pilot turned out (building, live, killed…) | no |
 
 No tool reads or changes anything in your own systems; every write is to your KotiOne review.

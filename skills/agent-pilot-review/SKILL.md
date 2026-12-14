@@ -30,6 +30,10 @@ available, use them:
 5. **Hand off:** when the review is complete (or the user wants to stop), call `get_pilot_brief` and give the user the
    brief: decision summary, human checks, tool permissions, success and stop criteria, test plan, build method,
    value and cost, and what still has to be validated.
+   On the free plan the tool returns a preview of the Agent Decision Record: the decision summary, what the agent
+   does and the human checks, followed by the names of the other sections. Give the user those three sections as
+   they are, list the other sections by name, and say the full record is part of KotiOne Pro (early access on
+   request: support@kotione.com, see https://kotione.com/pricing). Don't fill in the missing sections yourself.
 6. **Later:** if the user reports how the pilot went (building, live, killed), call `record_pilot_outcome`.
 
 If the connector isn't available, ask the user to connect KotiOne (https://kotione.com/mcp) and then start the review.
